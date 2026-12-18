@@ -44,10 +44,12 @@
       {
         "@context": "https://schema.org",
         "@type": "ProfilePage",
-        "name": "Leandro Barroso - Senior Web Developer CV",
+        "name": "Leandro Barroso - Software Developer CV",
         "about": {
           "@type": "Person",
-          "jobTitle": "Senior Web Developer",
+          "name": "Leandro Barroso",
+          "jobTitle": "Software Developer",
+          "worksFor": { "@type": "Organization", "name": "Heartfelt Technologies Ltd" },
           "specialty": ["Frontend Development", "Full Stack Development", "Database Design"],
           "knowsAbout": [
             "Angular",
@@ -57,6 +59,7 @@
             "CSS",
             "Ionic",
             "Next.js",
+            "React",
             "PostgreSQL",
             "MySQL",
             "SQL Server",
@@ -68,11 +71,14 @@
             "Drizzle",
             "Tailwind CSS",
             "REST APIs",
+            "AWS",
             "AWS Lambda",
             "Git",
             "GitHub",
             "Banking",
             "Healthcare",
+            "Clinical Trials",
+            "eCRF",
             "Process Optimization",
             "Product Development"
           ],
@@ -137,10 +143,10 @@
           <div class="md:col-span-8">
             <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight font-special">Leandro Barroso</h1>
             <p data-lang="en" class="i18n mt-2 text-base md:text-lg text-zinc-600 dark:text-zinc-300">
-              Senior Web Developer | frontend focus with full‑stack background
+              Software Developer
             </p>
             <p data-lang="pt" class="i18n hidden mt-2 text-base md:text-lg text-zinc-600 dark:text-zinc-300">
-              Senior Web Developer | foco em frontend com background full‑stack
+              Software Developer
             </p>
           </div>
           <address class="not-italic md:col-span-4 md:justify-self-end text-sm text-zinc-600 dark:text-zinc-300 space-y-1">
@@ -236,11 +242,14 @@
 
             <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-1 gap-2 text-sm font-display font-extrabold">
               <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Drizzle</span>
+              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">React</span>
               <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Tailwind CSS</span>
               <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">HTML/CSS</span>
               <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">JavaScript</span>
               <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Git/GitHub</span>
               <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">REST APIs</span>
+              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Go</span>
+              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">AWS</span>
               <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">Angular</span>
               <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">Ionic</span>
               <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">MySQL</span>
@@ -261,6 +270,32 @@
 
             <div class="mt-5 space-y-7">
               <article class="relative">
+                <div class="md:flex md:items-baseline md:justify-between">
+                  <h3 class="text-lg font-medium">Software Developer, Heartfelt Technologies Ltd</h3>
+                  <span class="text-xs text-zinc-500 dark:text-zinc-400">Remote · Sep 2026 — Present</span>
+                </div>
+                <button
+                  onclick="toggleJobDetails(this)"
+                  data-lang-en="[Show Details]"
+                  data-lang-pt="[Mostrar Detalhes]"
+                  aria-expanded="false"
+                  class="toggle-details mt-1 text-xs text-accent-700 dark:text-accent-300 hover:text-accent-500 dark:hover:text-accent-500 transition underline-offset-2 hover:underline"
+                >
+                  [Show Details]
+                </button>
+                <ul data-lang="en" class="job-details i18n mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
+                  <li>Development of clinical trial management software, centred on the electronic Case Report Form (eCRF) platform.</li>
+                  <li>Building system integrations and in‑house tools.</li>
+                  <li>Stack: Next.js, React, TypeScript, Go, AWS.</li>
+                </ul>
+                <ul data-lang="pt" class="job-details i18n hidden mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
+                  <li>Desenvolvimento de software de gestão de ensaios clínicos, centrado na plataforma de eCRF (Case Report Form eletrónico).</li>
+                  <li>Desenvolvimento de integrações entre sistemas e de ferramentas internas.</li>
+                  <li>Stack: Next.js, React, TypeScript, Go, AWS.</li>
+                </ul>
+              </article>
+
+              <article>
                 <div class="md:flex md:items-baseline md:justify-between">
                   <h3 class="text-lg font-medium">Software Developer, Cambridge Digital Health</h3>
                   <span class="text-xs text-zinc-500 dark:text-zinc-400">Remote · Jan 2020 — Aug 2026</span>
@@ -544,6 +579,42 @@
 
       a {
         color: inherit;
+      }
+
+      /* Print / PDF: hide controls, expand job details */
+      @media print {
+        @page {
+          size: A4;
+          margin: 8mm 0;
+        }
+        .fixed,
+        .toggle-details,
+        footer {
+          display: none !important;
+        }
+        .job-details.collapsed:not(.hidden) {
+          display: block !important;
+        }
+        html {
+          font-size: 13px;
+        }
+        header {
+          padding-top: 0 !important;
+          padding-bottom: 0.5rem !important;
+        }
+        main section {
+          padding-top: 0.75rem !important;
+          padding-bottom: 0.75rem !important;
+        }
+        main {
+          padding-bottom: 0 !important;
+        }
+        main section .space-y-7 > * + * {
+          margin-top: 1rem !important;
+        }
+        article {
+          break-inside: avoid;
+        }
       }
       /* Targeting non-GitHub links to maintain hover effect */
       a:not([href*="github.com"]):hover {
