@@ -1,627 +1,666 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Leandro Barroso — CV</title>
+    <meta name="description" content="Leandro Barroso — Software Developer, Porto. Full-stack, 10+ years: clinical trial software (eCRF), healthcare and banking." />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" type="image/png" href="./assets/favicon.png" />
-    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap" rel="stylesheet" />
-
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@900&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
     <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              accent: {
-                50: "#f5f7f6",
-                100: "#e8eeeb",
-                200: "#d2ddd6",
-                300: "#b9cbc0",
-                400: "#9bb3a7",
-                500: "#7f9b8f",
-                600: "#647e74",
-                700: "#51675f",
-                800: "#42534d",
-                900: "#374542",
-              },
-            },
-            fontFamily: {
-              sans: ["Inter", "ui-sans-serif", "system-ui"],
-              display: ["Doto", "ui-sans-serif", "system-ui"],
-              mono: ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"],
-              special: ["Doto", "ui-sans-serif", "system-ui"],
-            },
-          },
-        },
-        darkMode: "class",
-      };
+      (function () {
+        var t = localStorage.getItem("theme"), l = localStorage.getItem("lang");
+        document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+        if (l === "pt") document.documentElement.lang = "pt";
+      })();
     </script>
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfilePage",
-        "name": "Leandro Barroso - Software Developer CV",
-        "about": {
-          "@type": "Person",
-          "name": "Leandro Barroso",
-          "jobTitle": "Software Developer",
-          "worksFor": { "@type": "Organization", "name": "Heartfelt Technologies Ltd" },
-          "specialty": ["Frontend Development", "Full Stack Development", "Database Design"],
-          "knowsAbout": [
-            "Angular",
-            "TypeScript",
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Ionic",
-            "Next.js",
-            "React",
-            "PostgreSQL",
-            "MySQL",
-            "SQL Server",
-            ".NET",
-            "C#",
-            "Node.js",
-            "SolidJS",
-            "Go",
-            "Drizzle",
-            "Tailwind CSS",
-            "REST APIs",
-            "AWS",
-            "AWS Lambda",
-            "Git",
-            "GitHub",
-            "Banking",
-            "Healthcare",
-            "Clinical Trials",
-            "eCRF",
-            "Process Optimization",
-            "Product Development"
-          ],
-          "experience": "10+ years"
-        }
-      }
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "name": "Leandro Barroso - Software Developer CV",
+  "about": {
+    "@type": "Person",
+    "name": "Leandro Barroso",
+    "jobTitle": "Software Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Heartfelt Technologies Ltd"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Porto",
+      "addressCountry": "PT"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/lafbarroso"
+    ],
+    "specialty": [
+      "Full Stack Development",
+      "Frontend Development",
+      "Database Design"
+    ],
+    "knowsAbout": [
+      "TypeScript",
+      "JavaScript",
+      "Next.js",
+      "React",
+      "Angular",
+      "SolidJS",
+      "Ionic",
+      "Cordova",
+      "Capacitor",
+      "HTML",
+      "CSS",
+      "SCSS",
+      "Tailwind CSS",
+      "Bootstrap",
+      "jQuery",
+      "Node.js",
+      "Express",
+      "Go",
+      "C#",
+      ".NET",
+      "ASP.NET MVC",
+      "Entity Framework",
+      "REST APIs",
+      "FatFractal",
+      "PostgreSQL",
+      "MySQL",
+      "SQL Server",
+      "Drizzle",
+      "AWS",
+      "AWS Lambda",
+      "IIS",
+      "TFS",
+      "Git",
+      "GitHub",
+      "GitHub Actions",
+      "Banking",
+      "Credit",
+      "Healthcare",
+      "Clinical Trials",
+      "eCRF",
+      "Process Optimization",
+      "Product Development"
+    ],
+    "experience": "10+ years"
+  }
+}
     </script>
-  </head>
-  <body id="cv-body" class="bg-white text-zinc-900 antialiased selection:bg-accent-200 selection:text-zinc-900 font-sans">
-    <div class="fixed top-5 right-5 z-50 flex gap-2">
-      <button
-        id="langToggle"
-        class="rounded-full border border-zinc-300 px-3 py-1 text-sm text-zinc-700 hover:bg-zinc-50 active:scale-95 transition dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-800"
-        aria-label="Switch language"
-      >
-        EN
-      </button>
-      <button
-        onclick="toggleDarkMode()"
-        class="rounded-full border border-zinc-300 px-3 py-1 text-sm text-zinc-700 hover:bg-zinc-50 active:scale-95 transition dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-800"
-        aria-label="Toggle dark mode"
-      >
-        <svg
-          class="w-4 h-4 block dark:hidden"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <circle cx="12" cy="12" r="5"></circle>
-          <line x1="12" y1="1" x2="12" y2="3"></line>
-          <line x1="12" y1="21" x2="12" y2="23"></line>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-          <line x1="1" y1="12" x2="3" y2="12"></line>
-          <line x1="21" y1="12" x2="23" y2="12"></line>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
-
-        <svg
-          class="w-4 h-4 hidden dark:block"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-      </button>
-    </div>
-
-    <div class="mx-auto max-w-6xl px-6 md:px-10">
-      <header class="pt-12 md:pt-16 pb-8 md:pb-12">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
-          <div class="md:col-span-8">
-            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight font-special">Leandro Barroso</h1>
-            <p data-lang="en" class="i18n mt-2 text-base md:text-lg text-zinc-600 dark:text-zinc-300">
-              Software Developer
-            </p>
-            <p data-lang="pt" class="i18n hidden mt-2 text-base md:text-lg text-zinc-600 dark:text-zinc-300">
-              Software Developer
-            </p>
-          </div>
-          <address class="not-italic md:col-span-4 md:justify-self-end text-sm text-zinc-600 dark:text-zinc-300 space-y-1">
-            <div class="flex items-center gap-2">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M21 10.5C21 16 12 22 12 22S3 16 3 10.5a9 9 0 1 1 18 0Z" />
-                <circle cx="12" cy="10.5" r="3" />
-              </svg>
-              <span>Porto, Portugal</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" />
-                <path d="m22 8-10 6L2 8" />
-              </svg>
-              <a href="mailto:lafbarroso@gmail.com" class="underline decoration-accent-300 underline-offset-4 hover:decoration-2">lafbarroso@gmail.com</a>
-            </div>
-            <div class="flex items-center gap-2">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8.5h4V23h-4V8.5Zm7.5 0h3.84v1.98h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V23h-3.99v-6.58c0-1.57-.03-3.6-2.2-3.6-2.2 0-2.53 1.72-2.53 3.49V23H8V8.5Z"
-                />
-              </svg>
-              <a
-                href="https://www.linkedin.com/in/lafbarroso"
-                target="_blank"
-                rel="noreferrer"
-                class="underline decoration-accent-300 underline-offset-4 hover:decoration-2"
-                >linkedin.com/in/lafbarroso</a
-              >
-            </div>
-          </address>
-        </div>
-      </header>
-
-      <main class="pb-12">
-        <div class="lg:grid lg:grid-cols-8 lg:gap-x-12 cv-section-group">
-          <section class="py-6 lg:col-span-6 lg:order-1 cv-profile-section lg:mr-8">
-            <h2 data-lang="en" class="i18n text-sm uppercase tracking-widest text-zinc-500 dark:text-zinc-400 font-medium">Profile</h2>
-            <h2 data-lang="pt" class="i18n hidden text-sm uppercase tracking-widest text-zinc-500 dark:text-zinc-400 font-medium">Perfil</h2>
-            <p data-lang="en" class="i18n mt-3 leading-relaxed text-zinc-800 dark:text-zinc-200 text-justify">
-              <strong>Full‑stack Software Developer</strong> with <strong>10+ years of experience</strong>, currently building
-              <strong>clinical trial software (eCRF)</strong> for healthcare. Strong across <strong>Next.js / React / TypeScript</strong> on the frontend and
-              <strong>Go, PostgreSQL and AWS</strong> on the backend, with solid <strong>database design</strong> experience.<br />
-              Background in <strong>banking</strong> and <strong>healthcare</strong>, remote teams and larger organisations (incl. small team lead). Strong
-              interest in <strong>product development</strong> and process optimisation.
-            </p>
-
-            <p data-lang="pt" class="i18n hidden mt-3 leading-relaxed text-zinc-800 dark:text-zinc-200">
-              <strong>Software Developer full‑stack</strong> com <strong>mais de 10 anos de experiência</strong>, atualmente a desenvolver
-              <strong>software para ensaios clínicos (eCRF)</strong> na área da saúde. Forte em <strong>Next.js / React / TypeScript</strong> no frontend e em
-              <strong>Go, PostgreSQL e AWS</strong> no backend, com sólida experiência em <strong>desenho de bases de dados</strong>.<br />
-              Experiência em <strong>banca</strong> e <strong>saúde</strong>, equipas remotas e organizações maiores (incl. liderança de pequena equipa). Forte
-              interesse em <strong>desenvolvimento de produto</strong> e otimização de processos.
-            </p>
-          </section>
-
-          <section class="py-6 lg:col-span-2 lg:row-span-3 lg:order-2 cv-skills-section lg:ml-8">
-            <h2 data-lang="en" class="i18n text-sm uppercase tracking-widest font-medium">Core skills</h2>
-            <h2 data-lang="pt" class="i18n hidden text-sm uppercase tracking-widest font-medium">Competências chave</h2>
-            <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-1 gap-2 font-display font-extrabold">
-              <span
-                class="text-base md:text-lg tracking-tight inline-flex items-center gap-2 rounded-full border-2 border-zinc-300 dark:border-zinc-600 px-3 py-1.5 bg-accent-50/60 dark:bg-zinc-900/60 min-w-24"
-                >PostgreSQL</span
-              >
-              <span
-                class="text-base md:text-lg tracking-tight inline-flex items-center gap-2 rounded-full border-2 border-zinc-300 dark:border-zinc-600 px-3 py-1.5 bg-accent-50/60 dark:bg-zinc-900/60"
-                >TypeScript</span
-              >
-              <span
-                class="text-base md:text-lg tracking-tight inline-flex items-center gap-2 rounded-full border-2 border-zinc-300 dark:border-zinc-600 px-3 py-1.5 bg-accent-50/60 dark:bg-zinc-900/60"
-                >Next.js</span
-              >
-            </div>
-
-            <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-1 gap-2 text-sm font-display font-extrabold">
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Drizzle</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">React</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Tailwind CSS</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">HTML/CSS</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">JavaScript</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Git/GitHub</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">REST APIs</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">Go</span>
-              <span class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 px-3 py-1 dark:border-zinc-600">AWS</span>
-              <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">Angular</span>
-              <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">Ionic</span>
-              <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">MySQL</span>
-              <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">SQL Server</span>
-              <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">.NET / C#</span>
-              <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-800">Node.js</span>
-              <span class="inline-flex items-center gap-2 rounded-full border border-zinc-200 px-3 py-1 dark:border-zinc-600">SolidJS</span>
-              <span
-                class="inline-flex items-center gap-2 rounded-full border-2 border-zinc-200 bg-accent-100/90 px-3 py-1 dark:border-zinc-800 dark:bg-zinc-100/10"
-                >PT | EN</span
-              >
-            </div>
-          </section>
-
-          <section class="py-6 lg:col-span-6 lg:order-3 cv-experience-section lg:mr-8">
-            <h2 data-lang="en" class="i18n text-sm uppercase tracking-widest text-zinc-500 dark:text-zinc-400 font-medium">Experience</h2>
-            <h2 data-lang="pt" class="i18n hidden text-sm uppercase tracking-widest text-zinc-500 dark:text-zinc-400 font-medium">Experiência</h2>
-
-            <div class="mt-5 space-y-7">
-              <article class="relative">
-                <div class="md:flex md:items-baseline md:justify-between">
-                  <h3 class="text-lg font-medium">Software Developer, Heartfelt Technologies Ltd</h3>
-                  <span class="text-xs text-zinc-500 dark:text-zinc-400">Remote · Sep 2026 — Present</span>
-                </div>
-                <button
-                  onclick="toggleJobDetails(this)"
-                  data-lang-en="[Show Details]"
-                  data-lang-pt="[Mostrar Detalhes]"
-                  aria-expanded="true"
-                  class="toggle-details mt-1 text-xs text-accent-700 dark:text-accent-300 hover:text-accent-500 dark:hover:text-accent-500 transition underline-offset-2 hover:underline"
-                >
-                  [Hide Details]
-                </button>
-                <ul data-lang="en" class="job-details i18n mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">
-                  <li>Development of clinical trial management software, centred on the electronic Case Report Form (eCRF) platform.</li>
-                  <li>Building system integrations and in‑house tools.</li>
-                  <li>Stack: Next.js, React, TypeScript, Go, AWS, PostgreSQL, MySQL.</li>
-                </ul>
-                <ul data-lang="pt" class="job-details i18n hidden mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">
-                  <li>Desenvolvimento de software de gestão de ensaios clínicos, centrado na plataforma de eCRF (Case Report Form eletrónico).</li>
-                  <li>Desenvolvimento de integrações entre sistemas e de ferramentas internas.</li>
-                  <li>Stack: Next.js, React, TypeScript, Go, AWS, PostgreSQL, MySQL.</li>
-                </ul>
-              </article>
-
-              <article>
-                <div class="md:flex md:items-baseline md:justify-between">
-                  <h3 class="text-lg font-medium">Software Developer, Cambridge Digital Health</h3>
-                  <span class="text-xs text-zinc-500 dark:text-zinc-400">Remote · Jan 2020 — Aug 2026</span>
-                </div>
-                <button
-                  onclick="toggleJobDetails(this)"
-                  data-lang-en="[Show Details]"
-                  data-lang-pt="[Mostrar Detalhes]"
-                  aria-expanded="false"
-                  class="toggle-details mt-1 text-xs text-accent-700 dark:text-accent-300 hover:text-accent-500 dark:hover:text-accent-500 transition underline-offset-2 hover:underline"
-                >
-                  [Show Details]
-                </button>
-                <ul data-lang="en" class="job-details i18n mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Full‑stack development of web and mobile (hybrid) apps for the healthcare sector.</li>
-                  <li>Involved in multiple stages of the development cycle, with emphasis on implementation.</li>
-                  <li>Stack: Angular, TypeScript, JS, Ionic, PostgreSQL, Node.js, SolidJS, MySQL, Go, Next.js.</li>
-                </ul>
-                <ul data-lang="pt" class="job-details i18n hidden mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Desenvolvimento full‑stack de aplicações web e mobile (híbridas) para o setor da saúde.</li>
-                  <li>Envolvido em múltiplas fases do ciclo de desenvolvimento, com ênfase na implementação.</li>
-                  <li>Stack: Angular, TypeScript, JS, Ionic, PostgreSQL, Node.js, SolidJS, MySQL, Go, Next.js.</li>
-                </ul>
-              </article>
-
-              <article>
-                <div class="md:flex md:items-baseline md:justify-between">
-                  <h3 class="text-lg font-medium">Information Systems Consultant, ITSCredit</h3>
-                  <span class="text-xs text-zinc-500 dark:text-zinc-400">Porto · Jun 2018 — Dec 2019</span>
-                </div>
-                <button
-                  onclick="toggleJobDetails(this)"
-                  data-lang-en="[Show Details]"
-                  data-lang-pt="[Mostrar Detalhes]"
-                  aria-expanded="false"
-                  class="toggle-details mt-1 text-xs text-accent-700 dark:text-accent-300 hover:text-accent-500 dark:hover:text-accent-500 transition underline-offset-2 hover:underline"
-                >
-                  [Show Details]
-                </button>
-                <ul data-lang="en" class="job-details i18n mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Full‑stack development for credit & banking processes.</li>
-                  <li>Small team lead; international delivery.</li>
-                  <li>Stack: C#, .NET, SQL Server, Angular.</li>
-                </ul>
-                <ul data-lang="pt" class="job-details i18n hidden mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Desenvolvimento full‑stack em processos de crédito e banca.</li>
-                  <li>Liderança de pequena equipa; entrega internacional.</li>
-                  <li>Stack: C#, .NET, SQL Server, Angular.</li>
-                </ul>
-              </article>
-
-              <article>
-                <div class="md:flex md:items-baseline md:justify-between">
-                  <h3 class="text-lg font-medium">Information Systems Consultant, ITSector</h3>
-                  <span class="text-xs text-zinc-500 dark:text-zinc-400">Porto · May 2016 — Jun 2018</span>
-                </div>
-                <button
-                  onclick="toggleJobDetails(this)"
-                  data-lang-en="[Show Details]"
-                  data-lang-pt="[Mostrar Detalhes]"
-                  aria-expanded="false"
-                  class="toggle-details mt-1 text-xs text-accent-700 dark:text-accent-300 hover:text-accent-500 dark:hover:text-accent-500 transition underline-offset-2 hover:underline"
-                >
-                  [Show Details]
-                </button>
-                <ul data-lang="en" class="job-details i18n mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Banking solutions development.</li>
-                  <li>Stack: C#, .NET, SQL Server.</li>
-                </ul>
-                <ul data-lang="pt" class="job-details i18n hidden mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Desenvolvimento de soluções para banca.</li>
-                  <li>Stack: C#, .NET, SQL Server.</li>
-                </ul>
-              </article>
-
-              <article>
-                <div class="md:flex md:items-baseline md:justify-between">
-                  <h3 class="text-lg font-medium">Web Developer, PcPlus</h3>
-                  <span class="text-xs text-zinc-500 dark:text-zinc-400">Porto · May 2015 — Mar 2016</span>
-                </div>
-                <button
-                  onclick="toggleJobDetails(this)"
-                  data-lang-en="[Show Details]"
-                  data-lang-pt="[Mostrar Detalhes]"
-                  aria-expanded="false"
-                  class="toggle-details mt-1 text-xs text-accent-700 dark:text-accent-300 hover:text-accent-500 dark:hover:text-accent-500 transition underline-offset-2 hover:underline"
-                >
-                  [Show Details]
-                </button>
-                <ul data-lang="en" class="job-details i18n mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Front‑end & back‑end of a billing system.</li>
-                  <li>Stack: ASP.NET MVC, SQL, Bootstrap.</li>
-                </ul>
-                <ul data-lang="pt" class="job-details i18n hidden mt-2 list-disc pl-5 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed collapsed">
-                  <li>Front‑end e back‑end de sistema de faturação.</li>
-                  <li>Stack: ASP.NET MVC, SQL, Bootstrap.</li>
-                </ul>
-              </article>
-            </div>
-          </section>
-
-          <section class="py-6 lg:col-span-6 lg:order-4 cv-education-section lg:mr-8">
-            <h2 data-lang="en" class="i18n text-sm uppercase tracking-widest text-zinc-500 dark:text-zinc-400 font-medium">Education</h2>
-            <h2 data-lang="pt" class="i18n hidden text-sm uppercase tracking-widest text-zinc-500 dark:text-zinc-400 font-medium">Educação</h2>
-
-            <div class="mt-4">
-              <div class="md:flex md:items-baseline md:justify-between">
-                <h3 class="text-lg font-medium i18n" data-lang="en">MSc in Informatics Engineering</h3>
-                <h3 class="text-lg font-medium i18n hidden" data-lang="pt">Mestrado em Engenharia Informática</h3>
-                <span class="text-xs text-zinc-500 dark:text-zinc-400">2007 — 2014</span>
-              </div>
-              <p class="text-zinc-700 dark:text-zinc-300 mt-1 i18n" data-lang="en">University of Coimbra, Portugal</p>
-              <p class="text-zinc-700 dark:text-zinc-300 mt-1 i18n hidden" data-lang="pt">Universidade de Coimbra, Portugal</p>
-            </div>
-          </section>
-        </div>
-
-        <footer class="pt-8 mt-8 border-t border-zinc-200 dark:border-zinc-800 text-xs text-zinc-500 dark:text-zinc-400">
-          <p class="text-zinc-400 dark:text-zinc-600">
-            <span data-lang="en" class="i18n"
-              >Built by Leandro Barroso with HTML, Tailwind CSS, and Vanilla JS. View source on
-              <a
-                href="https://github.com/lafbarroso/cv"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-accent-300 underline-offset-4 hover:decoration-2"
-                >GitHub</a
-              >.</span
-            >
-            <span data-lang="pt" class="i18n hidden"
-              >Construído por Leandro Barroso com HTML, Tailwind CSS e Vanilla JS. Ver código em
-              <a
-                href="https://github.com/lafbarroso/cv"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-accent-300 underline-offset-4 hover:decoration-2"
-                >GitHub</a
-              >.</span
-            >
-          </p>
-        </footer>
-      </main>
-    </div>
-
-    <script>
-      // --- Dark Mode Logic (Mantido) ---
-      const body = document.getElementById("cv-body");
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-
-      const savedTheme = localStorage.getItem("theme");
-      if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
-        body.classList.add("dark", "bg-zinc-950", "text-zinc-100");
-      } else if (savedTheme === "light") {
-        body.classList.remove("dark", "bg-zinc-950", "text-zinc-100");
-      }
-
-      function toggleDarkMode() {
-        body.classList.toggle("dark");
-        body.classList.toggle("bg-zinc-950");
-        body.classList.toggle("text-zinc-100");
-        if (body.classList.contains("dark")) {
-          localStorage.setItem("theme", "dark");
-        } else {
-          localStorage.setItem("theme", "light");
-        }
-      }
-
-      // --- Job Details Toggle Logic (Mantido) ---
-      function toggleJobDetails(button) {
-        const article = button.closest("article");
-        const currentLang = document.documentElement.lang;
-
-        // Apenas seleciona a lista visível (da língua atual)
-        const detailsList = article.querySelector(`.job-details[data-lang="${currentLang}"]:not(.hidden)`);
-
-        if (!detailsList) return;
-
-        // Alternar a classe 'collapsed' (isto faz o show/hide)
-        detailsList.classList.toggle("collapsed");
-
-        let isExpanded = !detailsList.classList.contains("collapsed");
-        button.setAttribute("aria-expanded", isExpanded);
-
-        // Atualizar o texto do botão
-        const showText = button.getAttribute(`data-lang-${currentLang === "pt" ? "pt" : "en"}`);
-        const hideText = currentLang === "pt" ? "[Ocultar Detalhes]" : "[Hide Details]";
-
-        button.textContent = isExpanded ? hideText : showText;
-      }
-
-      // --- Language Toggle Logic ---
-      let currentLang = "en";
-
-      function updateJobToggleButtons(newLang) {
-        document.querySelectorAll(".toggle-details").forEach((button) => {
-          const article = button.closest("article");
-          const isExpanded = button.getAttribute("aria-expanded") === "true";
-
-          const showText = button.getAttribute(`data-lang-${newLang === "pt" ? "pt" : "en"}`);
-          const hideText = newLang === "pt" ? "[Ocultar Detalhes]" : "[Hide Details]";
-
-          button.textContent = isExpanded ? hideText : showText;
-
-          // *** CORREÇÃO: Forçar o estado de "aberto" para a ul da nova língua ***
-          if (isExpanded) {
-            // 1. Colapsar TODAS as listas de detalhes neste artigo
-            article.querySelectorAll(".job-details").forEach((list) => {
-              list.classList.add("collapsed");
-            });
-
-            // 2. Abrir (remover 'collapsed') APENAS a lista de detalhes da nova língua
-            const newDetailsList = article.querySelector(`.job-details[data-lang="${newLang}"]`);
-            if (newDetailsList) {
-              newDetailsList.classList.remove("collapsed");
-            }
-          }
-          // *******************************************************************
-        });
-      }
-
-      function applyLang(lang) {
-        currentLang = lang;
-        document.documentElement.lang = lang;
-
-        document.querySelectorAll(".i18n").forEach((el) => {
-          const elLang = el.getAttribute("data-lang");
-          if (!elLang) return;
-
-          if (elLang === lang) {
-            el.classList.remove("hidden");
-          } else {
-            el.classList.add("hidden");
-          }
-        });
-
-        // Sincroniza o estado "aberto" e traduz o texto do botão
-        updateJobToggleButtons(lang);
-        const btn = document.getElementById("langToggle");
-        btn.textContent = lang.toUpperCase();
-      }
-
-      applyLang("en");
-      document.getElementById("langToggle").addEventListener("click", () => {
-        applyLang(currentLang === "en" ? "pt" : "en");
-      });
-    </script>
-
     <style>
-      /* Keeping this style block minimal and efficient */
-      .font-display {
-        letter-spacing: -0.02em;
+      :root {
+        --page: #080b0a; --win: #0e1311; --chrome: #0b0f0d; --line: #26302c; --line2: #33413b; --hover: #16201c;
+        --text: #d6e0da; --strong: #ffffff; --muted: #8fa39a; --soft: #b7c6be; --faint: #2e3934; --gutter: #6f8279;
+        --accent: #7ee2a8; --amber: #e6b450; --fe: #e6b450; --be: #7ee2a8; --db: #c08a5b; --chip-ink: #0b0f0d;
+        color-scheme: dark;
       }
-
-      /* --- CSS FOR COLLAPSIBLE DETAILS (maintained) --- */
-      .job-details.collapsed {
-        display: none !important;
+      [data-theme="light"] {
+        --page: #eef1ee; --win: #ffffff; --chrome: #f6f8f5; --line: #d8dfda; --line2: #c5cfc9; --hover: #edf2ee;
+        --text: #26302c; --strong: #0b0f0d; --muted: #5b6b63; --soft: #46544d; --faint: #d3dad5; --gutter: #6b7b73;
+        --accent: #2f7d57; --amber: #8a5d00; --fe: #c08a12; --be: #2f9a68; --db: #9a6234; --chip-ink: #ffffff;
+        color-scheme: light;
       }
-      .job-details:not(.collapsed) {
-        display: block !important;
+      html[lang="en"] [data-lang="pt"], html[lang="pt"] [data-lang="en"] { display: none !important; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--page); color: var(--text); font-family: Inter, system-ui, sans-serif; padding: 40px 24px; -webkit-font-smoothing: antialiased; }
+      a { color: inherit; }
+      a:hover { color: var(--amber); }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+      .window { max-width: 1200px; margin: 0 auto; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--win); }
+      .titlebar { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--chrome); border-bottom: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+      .titlebar i { width: 10px; height: 10px; border-radius: 50%; background: var(--faint); }
+      .titlebar span { flex: 1; text-align: center; }
+      .frame { display: flex; }
+      .side { flex: 0 0 210px; background: var(--chrome); border-right: 1px solid var(--line); padding: 18px 0; font-size: 13px; line-height: 2.1; }
+      .side .label { padding: 0 18px; font-size: 11px; letter-spacing: 0.12em; color: var(--muted); }
+      .side a { display: block; padding: 0 18px; text-decoration: none; border-left: 2px solid transparent; }
+      .side a:hover { background: var(--hover); border-left-color: var(--accent); color: var(--strong); }
+      main { flex: 1 1 auto; min-width: 0; }
+      .tabs { display: flex; background: var(--chrome); border-bottom: 1px solid var(--line); }
+      .tab { padding: 11px 18px; background: transparent; color: var(--muted); border: 0; border-top: 2px solid transparent; font-size: 13px; cursor: pointer; }
+      .tab[aria-pressed="true"] { background: var(--win); color: var(--strong); border-top-color: var(--accent); }
+      .tab:hover { color: var(--strong); }
+      .tab small { margin-left: 6px; color: var(--muted); font-size: 11px; }
+      .content { padding: 32px 36px 40px 16px; display: flex; flex-direction: column; gap: 40px; }
+      .ln { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 0 20px; scroll-margin-top: 16px; }
+      .ln > .n { font-size: 12px; color: var(--gutter); text-align: right; padding-top: 4px; user-select: none; }
+      .ln > div { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+      h1 { margin: 0; font-family: Doto, monospace; font-weight: 900; font-size: clamp(42px, 7vw, 84px); line-height: 1; color: var(--strong); }
+      .contact { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; }
+      .contact .title { color: var(--amber); }
+      .contact .where { color: var(--muted); }
+      h2 { margin: 0; font-family: "JetBrains Mono", monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+      .profile { margin: 0; font-size: 18px; line-height: 1.65; max-width: 860px; }
+      strong { color: var(--strong); font-weight: 600; }
+      .head-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
+      .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 12px; color: var(--soft); }
+      .legend > span { display: inline-flex; align-items: center; gap: 6px; }
+      .legend .sep { width: 1px; height: 12px; background: var(--line2); }
+      .sw { width: 10px; height: 10px; border-radius: 2px; }
+      .matrix-scroll { overflow-x: auto; }
+      .matrix-wrap { background: var(--chrome); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px 14px; }
+      .matrix { width: 100%; min-width: 700px; border-collapse: collapse; table-layout: fixed; font-family: "JetBrains Mono", monospace; }
+      .matrix th, .matrix td { padding: 0; }
+      .matrix tbody th[scope="row"] { text-align: right; font-size: 12px; font-weight: 400; color: var(--text); padding-right: 16px; white-space: nowrap; }
+      .matrix tbody td { text-align: center; height: 22px; }
+      .matrix .domains th { text-align: left; font-size: 11px; font-weight: 400; color: var(--muted); }
+      .matrix .domains td { padding: 0 4px 6px; }
+      .pill { display: block; background: var(--hover); border: 1px solid var(--line2); border-radius: 4px; padding: 4px 0; text-align: center; font-size: 11px; color: var(--text); }
+      .matrix .jobs th { font-size: 12px; font-weight: 500; color: var(--strong); padding: 4px 0 8px; border-bottom: 1px solid var(--line); line-height: 1.4; }
+      .matrix .jobs .yr { display: block; color: var(--amber); font-size: 11px; font-weight: 400; }
+      .matrix .group th { text-align: left; font-size: 10px; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); padding: 12px 0 2px; }
+      .dot { display: inline-block; border-radius: 50%; vertical-align: middle; }
+      .dot.fe { color: var(--fe); } .dot.be { color: var(--be); } .dot.db { color: var(--db); }
+      .l3 { width: 14px; height: 14px; background: currentColor; }
+      .l2 { width: 8px; height: 8px; background: currentColor; }
+      .l1 { width: 10px; height: 10px; border: 2px solid currentColor; }
+      .l0 { width: 4px; height: 4px; background: var(--faint); }
+      .legend .dot { color: var(--text); }
+      #stack:not(.show-all) .minor { display: none; }
+      #stack:not(.show-all) .when-expanded, #stack.show-all .when-collapsed { display: none; }
+      .matrix-foot { display: flex; justify-content: center; padding-top: 12px; margin-top: 8px; border-top: 1px solid var(--line); }
+      .btn { min-height: 36px; padding: 0 14px; background: transparent; border: 1px solid var(--line2); border-radius: 6px; color: var(--text); font: 12px "JetBrains Mono", monospace; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+      .btn:hover { border-color: var(--accent); color: var(--strong); }
+      .note { margin: 0; font-size: 12px; color: var(--muted); }
+      .job { display: flex; flex-direction: column; gap: 6px; }
+      .jobs-list { display: flex; flex-direction: column; gap: 26px; }
+      .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; }
+      h3 { margin: 0; font-size: 19px; font-weight: 600; color: var(--strong); }
+      .meta { font-size: 13px; color: var(--amber); }
+      .job ul { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.65; }
+      .stack { margin: 0; font-size: 12px; line-height: 1.7; color: var(--muted); }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .chip { font-size: 14px; font-weight: 700; color: var(--chip-ink); background: var(--amber); border-radius: 6px; padding: 5px 10px; }
+      .plain { margin: 0; font-size: 15px; }
+      .skills-list { margin: 0; font-size: 13px; line-height: 1.9; color: var(--soft); }
+      .statusbar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; padding: 4px 14px; background: var(--hover); border-top: 1px solid var(--line); color: var(--soft); font-size: 12px; }
+      .statusbar .branch { color: var(--accent); }
+      .statusbar .push { margin-left: auto; }
+      .statusbar .btn { min-height: 32px; padding: 0 10px; }
+      [data-theme="dark"] .when-light, [data-theme="light"] .when-dark { display: none; }
+      .site-foot { max-width: 1200px; margin: 16px auto 0; font-size: 12px; color: var(--muted); }
+      @media screen and (max-width: 900px) {
+        body { padding: 16px 10px; }
+        .side { display: none; }
+        .ln { grid-template-columns: minmax(0, 1fr); }
+        .ln > .n { display: none; }
+        .content { padding: 24px 18px 32px; }
+        .profile { font-size: 16px; }
+        .matrix-wrap { padding: 12px 0 10px; }
+        .matrix { min-width: 600px; }
+        .matrix col:first-child { width: 122px !important; }
+        .matrix tr > :first-child { position: sticky; left: 0; z-index: 1; background: var(--chrome); padding-left: 12px; }
+        .matrix tbody th[scope="row"] { font-size: 11px; padding-right: 10px; white-space: normal; }
+        .matrix .group th { position: static; }
+        .matrix .group th span { position: sticky; left: 12px; }
       }
-
-      /* Base section divider for all sections (except the first one in the grid) */
-      main section {
-        border-top: 1px solid rgba(24, 24, 27, 0.06);
-      }
-      .dark main section {
-        border-top-color: rgba(244, 244, 245, 0.08);
-      }
-      /* Remove the top border from the very first section on mobile */
-      main .cv-section-group:first-child section:first-child {
-        border-top: none;
-      }
-
-      /* Two-Column Layout Dividers and Padding (Lg Screens) */
-      @media (min-width: 1024px) {
-        /* Remove all default borders within the grid */
-        .lg\:grid section {
-          border-top: none !important;
-        }
-      }
-
-      a {
-        color: inherit;
-      }
-
-      /* Print / PDF: hide controls, expand job details */
       @media print {
-        @page {
-          size: A4;
-          margin: 8mm 0;
+        :root, [data-theme] {
+          --page: #fff; --win: #fff; --chrome: #fff; --line: #d8dfda; --line2: #c5cfc9; --hover: #f1f4f2;
+          --text: #26302c; --strong: #0b0f0d; --muted: #5b6b63; --soft: #46544d; --faint: #d3dad5;
+          --accent: #2f7d57; --amber: #8a5d00; --fe: #c08a12; --be: #2f9a68; --db: #9a6234; --chip-ink: #fff;
+          color-scheme: light;
         }
-        .fixed,
-        .toggle-details,
-        footer {
-          display: none !important;
-        }
-        .job-details.collapsed:not(.hidden) {
-          display: block !important;
-        }
-        html {
-          font-size: 13px;
-        }
-        header {
-          padding-top: 0 !important;
-          padding-bottom: 0.5rem !important;
-        }
-        main section {
-          padding-top: 0.75rem !important;
-          padding-bottom: 0.75rem !important;
-        }
-        main {
-          padding-bottom: 0 !important;
-        }
-        main section .space-y-7 > * + * {
-          margin-top: 0.75rem !important;
-        }
-        article {
-          break-inside: avoid;
-        }
-      }
-      /* Targeting non-GitHub links to maintain hover effect */
-      a:not([href*="github.com"]):hover {
-        color: #51675f;
+        html { background: #fff; }
+        @page { size: A4; margin: 8mm 11mm; }
+        * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        body { padding: 0; font-size: 12px; }
+        .window { border: 0; border-radius: 0; }
+        .titlebar, .side, .tabs, .statusbar, .site-foot, .ln > .n, .matrix-foot, .note { display: none !important; }
+        .ln { grid-template-columns: minmax(0, 1fr); }
+        .ln > div { gap: 4px; }
+        .content { padding: 0; gap: 9px; }
+        h1 { font-size: 34px; }
+        .contact { font-size: 11px; }
+        h2 { font-size: 10px; }
+        .profile { font-size: 11.5px; line-height: 1.45; max-width: none; }
+        .matrix-wrap { padding: 6px 10px 4px; }
+        .matrix-scroll { overflow: visible; }
+        .matrix { min-width: 0; }
+        .matrix tbody td { height: 11.5px; }
+        .matrix .group th { padding: 3px 0 0; font-size: 7.5px; }
+        .matrix tbody th[scope="row"], .matrix .jobs th { font-size: 10px; }
+        .pill, .matrix .jobs .yr { font-size: 9px; }
+        .l3 { width: 11px; height: 11px; } .l2 { width: 6px; height: 6px; } .l1 { width: 8px; height: 8px; }
+        .legend { font-size: 9px; }
+        .jobs-list { gap: 7px; }
+        h3 { font-size: 13px; }
+        .meta { font-size: 10px; }
+        .job { gap: 2px; break-inside: avoid; }
+        .job ul { font-size: 10.5px; line-height: 1.4; }
+        .stack, .skills-list { font-size: 9px; line-height: 1.45; }
+        .chip { font-size: 10px; padding: 2px 7px; }
+        .plain { font-size: 11px; }
+        .matrix-wrap { border-radius: 6px; }
+        .matrix .domains td { padding-bottom: 3px; }
+        .pill { padding: 2px 0; }
+        .matrix .jobs th { padding: 2px 0 4px; }
       }
     </style>
+  </head>
+  <body>
+    <div class="window">
+      <div class="titlebar mono" aria-hidden="true"><i></i><i></i><i></i><span>leandro-barroso — cv</span></div>
+      <div class="frame">
+        <nav class="side mono" aria-label="Sections">
+          <div class="label"><span data-lang="en">CONTENTS</span><span data-lang="pt">ÍNDICE</span></div>
+          <a href="#profile"><span data-lang="en">profile</span><span data-lang="pt">perfil</span></a>
+          <a href="#stack"><span data-lang="en">stack-by-job</span><span data-lang="pt">stack-por-emprego</span></a>
+          <a href="#experience"><span data-lang="en">experience</span><span data-lang="pt">experiência</span></a>
+          <a href="#skills"><span data-lang="en">skills</span><span data-lang="pt">competências</span></a>
+          <a href="#education"><span data-lang="en">education</span><span data-lang="pt">formação</span></a>
+          <a href="mailto:lafbarroso@gmail.com"><span data-lang="en">contact</span><span data-lang="pt">contacto</span></a>
+        </nav>
+
+        <main>
+          <div class="tabs mono" aria-label="Language">
+            <button type="button" class="tab mono" data-set-lang="en" aria-pressed="true">README.md<small>EN</small></button>
+            <button type="button" class="tab mono" data-set-lang="pt" aria-pressed="false">LEIA-ME.md<small>PT</small></button>
+          </div>
+
+          <div class="content">
+            <header class="ln">
+              <span class="n" aria-hidden="true">1</span>
+              <div>
+                <h1>Leandro Barroso</h1>
+                <div class="contact mono">
+                  <span class="title">Software Developer</span>
+                  <span class="where">Porto, Portugal · <span data-lang="en">Remote</span><span data-lang="pt">Remoto</span></span>
+                  <a href="mailto:lafbarroso@gmail.com">lafbarroso@gmail.com</a>
+                  <a href="https://www.linkedin.com/in/lafbarroso" target="_blank" rel="noreferrer">linkedin.com/in/lafbarroso</a>
+                </div>
+              </div>
+            </header>
+
+            <section id="profile" class="ln">
+              <span class="n" aria-hidden="true">4</span>
+              <div>
+                <h2><span data-lang="en">Profile</span><span data-lang="pt">Perfil</span></h2>
+                <p class="profile" data-lang="en">
+                  <strong>Full‑stack Software Developer</strong> with <strong>10+ years of experience</strong>, currently building
+                  <strong>clinical trial software (eCRF)</strong> for healthcare. Strong across Next.js / React / TypeScript on the frontend and
+                  Go, PostgreSQL and AWS on the backend, with solid database design experience. Background in banking and healthcare, remote teams
+                  and larger organisations (incl. small team lead). Strong interest in product development and process optimisation.
+                </p>
+                <p class="profile" data-lang="pt">
+                  <strong>Software Developer full‑stack</strong> com <strong>mais de 10 anos de experiência</strong>, atualmente a desenvolver
+                  <strong>software para ensaios clínicos (eCRF)</strong> na área da saúde. Forte em Next.js / React / TypeScript no frontend e em
+                  Go, PostgreSQL e AWS no backend, com sólida experiência em desenho de bases de dados. Experiência em banca e saúde, equipas
+                  remotas e organizações maiores (incl. liderança de pequena equipa). Forte interesse em desenvolvimento de produto e otimização
+                  de processos.
+                </p>
+              </div>
+            </section>
+
+            <section id="stack" class="ln">
+              <span class="n" aria-hidden="true">8</span>
+              <div>
+                <div class="head-row">
+                  <h2><span data-lang="en">Stack by job</span><span data-lang="pt">Stack por emprego</span></h2>
+                  <div class="legend mono">
+                    <span><span class="dot l3"></span><span data-lang="en">main</span><span data-lang="pt">principal</span></span>
+                    <span><span class="dot l2"></span><span data-lang="en">used</span><span data-lang="pt">usado</span></span>
+                    <span><span class="dot l1"></span><span data-lang="en">occasional</span><span data-lang="pt">ocasional</span></span>
+                    <span class="sep" aria-hidden="true"></span>
+                    <span><span class="sw" style="background: var(--fe)"></span>frontend</span>
+                    <span><span class="sw" style="background: var(--be)"></span><span data-lang="en">backend &amp; infra</span><span data-lang="pt">backend e infra</span></span>
+                    <span><span class="sw" style="background: var(--db)"></span><span data-lang="en">data</span><span data-lang="pt">dados</span></span>
+                  </div>
+                </div>
+                <div class="matrix-wrap">
+<div class="matrix-scroll">
+<table class="matrix"><colgroup><col style="width: 180px" /><col span="5" /></colgroup>
+<caption class="sr-only"><span data-lang="en">Technologies used in each job, by relevance</span><span data-lang="pt">Tecnologias usadas em cada emprego, por relevância</span></caption>
+<thead>
+<tr class="domains"><th scope="row"><span data-lang="en">domain</span><span data-lang="pt">domínio</span></th><td><span class="pill"><span data-lang="en">billing</span><span data-lang="pt">faturação</span></span></td><td colspan="2"><span class="pill"><span data-lang="en">banking · credit</span><span data-lang="pt">banca · crédito</span></span></td><td><span class="pill"><span data-lang="en">healthcare</span><span data-lang="pt">saúde</span></span></td><td><span class="pill"><span data-lang="en">clinical trials</span><span data-lang="pt">ensaios clínicos</span></span></td></tr>
+<tr class="jobs"><td></td>
+<th scope="col">PcPlus<span class="yr"><span data-lang="en">2015–16</span><span data-lang="pt">2015–16</span></span></th>
+<th scope="col">ITSector<span class="yr"><span data-lang="en">2016–18</span><span data-lang="pt">2016–18</span></span></th>
+<th scope="col">ITSCredit<span class="yr"><span data-lang="en">2018–19</span><span data-lang="pt">2018–19</span></span></th>
+<th scope="col">Cambridge DH<span class="yr"><span data-lang="en">2020–26</span><span data-lang="pt">2020–26</span></span></th>
+<th scope="col">Heartfelt<span class="yr"><span data-lang="en">2026–now</span><span data-lang="pt">2026–atual</span></span></th>
+</tr></thead>
+<tbody><tr class="group"><th colspan="6" scope="rowgroup"><span data-lang="en">Languages</span><span data-lang="pt">Linguagens</span></th></tr>
+<tr><th scope="row">C#</th>
+<td><span class="dot l3 be" role="img" aria-label="C# · PcPlus: main"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="C# · ITSector: main"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="C# · ITSCredit: main"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr class="minor"><th scope="row">JavaScript</th>
+<td><span class="dot l2 fe" role="img" aria-label="JavaScript · PcPlus: used"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="JavaScript · ITSector: used"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="JavaScript · ITSCredit: used"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="JavaScript · Cambridge DH: used"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="JavaScript · Heartfelt: used"></span></td>
+</tr>
+<tr><th scope="row">TypeScript</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="TypeScript · ITSector: used"></span></td>
+<td><span class="dot l3 fe" role="img" aria-label="TypeScript · ITSCredit: main"></span></td>
+<td><span class="dot l3 fe" role="img" aria-label="TypeScript · Cambridge DH: main"></span></td>
+<td><span class="dot l3 fe" role="img" aria-label="TypeScript · Heartfelt: main"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Go</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l1 be" role="img" aria-label="Go · Cambridge DH: occasional"></span></td>
+<td><span class="dot l1 be" role="img" aria-label="Go · Heartfelt: occasional"></span></td>
+</tr>
+</tbody>
+<tbody><tr class="group"><th colspan="6" scope="rowgroup"><span data-lang="en">Frontend</span><span data-lang="pt">Frontend</span></th></tr>
+<tr><th scope="row">CSS / SCSS</th>
+<td><span class="dot l3 fe" role="img" aria-label="CSS / SCSS · PcPlus: main"></span></td>
+<td><span class="dot l3 fe" role="img" aria-label="CSS / SCSS · ITSector: main"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="CSS / SCSS · ITSCredit: used"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="CSS / SCSS · Cambridge DH: used"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Bootstrap</th>
+<td><span class="dot l2 fe" role="img" aria-label="Bootstrap · PcPlus: used"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr class="minor"><th scope="row">jQuery</th>
+<td><span class="dot l2 fe" role="img" aria-label="jQuery · PcPlus: used"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="jQuery · ITSector: used"></span></td>
+<td><span class="dot l1 fe" role="img" aria-label="jQuery · ITSCredit: occasional"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr><th scope="row">Angular</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="Angular · ITSCredit: used"></span></td>
+<td><span class="dot l3 fe" role="img" aria-label="Angular · Cambridge DH: main"></span></td>
+<td><span class="dot l1 fe" role="img" aria-label="Angular · Heartfelt: occasional"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Ionic</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="Ionic · Cambridge DH: used"></span></td>
+<td><span class="dot l1 fe" role="img" aria-label="Ionic · Heartfelt: occasional"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Cordova / Capacitor</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="Cordova / Capacitor · Cambridge DH: used"></span></td>
+<td><span class="dot l1 fe" role="img" aria-label="Cordova / Capacitor · Heartfelt: occasional"></span></td>
+</tr>
+<tr class="minor"><th scope="row">SolidJS</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l1 fe" role="img" aria-label="SolidJS · Cambridge DH: occasional"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="SolidJS · Heartfelt: used"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Tailwind CSS</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="Tailwind CSS · Cambridge DH: used"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="Tailwind CSS · Heartfelt: used"></span></td>
+</tr>
+<tr><th scope="row">React</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="React · Cambridge DH: used"></span></td>
+<td><span class="dot l3 fe" role="img" aria-label="React · Heartfelt: main"></span></td>
+</tr>
+<tr><th scope="row">Next.js</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 fe" role="img" aria-label="Next.js · Cambridge DH: used"></span></td>
+<td><span class="dot l3 fe" role="img" aria-label="Next.js · Heartfelt: main"></span></td>
+</tr>
+</tbody>
+<tbody><tr class="group"><th colspan="6" scope="rowgroup"><span data-lang="en">Backend</span><span data-lang="pt">Backend</span></th></tr>
+<tr><th scope="row">ASP.NET MVC / Web Forms</th>
+<td><span class="dot l3 be" role="img" aria-label="ASP.NET MVC / Web Forms · PcPlus: main"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="ASP.NET MVC / Web Forms · ITSector: main"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="ASP.NET MVC / Web Forms · ITSCredit: main"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Entity Framework</th>
+<td><span class="dot l2 be" role="img" aria-label="Entity Framework · PcPlus: used"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="Entity Framework · ITSector: used"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="Entity Framework · ITSCredit: used"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr class="minor"><th scope="row">REST APIs</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="REST APIs · ITSector: used"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="REST APIs · ITSCredit: used"></span></td>
+<td><span class="dot l1 be" role="img" aria-label="REST APIs · Cambridge DH: occasional"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="REST APIs · Heartfelt: used"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Node.js</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="Node.js · Cambridge DH: used"></span></td>
+<td><span class="dot l1 be" role="img" aria-label="Node.js · Heartfelt: occasional"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Express</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="Express · Cambridge DH: used"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr><th scope="row">FatFractal</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="FatFractal · Cambridge DH: main"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+</tbody>
+<tbody><tr class="group"><th colspan="6" scope="rowgroup"><span data-lang="en">Data</span><span data-lang="pt">Dados</span></th></tr>
+<tr><th scope="row">SQL Server</th>
+<td><span class="dot l3 db" role="img" aria-label="SQL Server · PcPlus: main"></span></td>
+<td><span class="dot l3 db" role="img" aria-label="SQL Server · ITSector: main"></span></td>
+<td><span class="dot l3 db" role="img" aria-label="SQL Server · ITSCredit: main"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr><th scope="row">PostgreSQL</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l3 db" role="img" aria-label="PostgreSQL · Cambridge DH: main"></span></td>
+<td><span class="dot l3 db" role="img" aria-label="PostgreSQL · Heartfelt: main"></span></td>
+</tr>
+<tr class="minor"><th scope="row">MySQL</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 db" role="img" aria-label="MySQL · Cambridge DH: used"></span></td>
+<td><span class="dot l2 db" role="img" aria-label="MySQL · Heartfelt: used"></span></td>
+</tr>
+<tr class="minor"><th scope="row">Drizzle</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 db" role="img" aria-label="Drizzle · Cambridge DH: used"></span></td>
+<td><span class="dot l2 db" role="img" aria-label="Drizzle · Heartfelt: used"></span></td>
+</tr>
+</tbody>
+<tbody><tr class="group"><th colspan="6" scope="rowgroup"><span data-lang="en">Infra &amp; tools</span><span data-lang="pt">Infra e ferramentas</span></th></tr>
+<tr><th scope="row">IIS</th>
+<td><span class="dot l2 be" role="img" aria-label="IIS · PcPlus: used"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="IIS · ITSector: main"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="IIS · ITSCredit: used"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr><th scope="row">TFS</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="TFS · ITSector: main"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="TFS · ITSCredit: main"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+</tr>
+<tr><th scope="row">Git</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="Git · Cambridge DH: main"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="Git · Heartfelt: main"></span></td>
+</tr>
+<tr class="minor"><th scope="row">GitHub Actions</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="GitHub Actions · Cambridge DH: used"></span></td>
+<td><span class="dot l2 be" role="img" aria-label="GitHub Actions · Heartfelt: used"></span></td>
+</tr>
+<tr><th scope="row">AWS</th>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l0" aria-hidden="true"></span></td>
+<td><span class="dot l1 be" role="img" aria-label="AWS · Cambridge DH: occasional"></span></td>
+<td><span class="dot l3 be" role="img" aria-label="AWS · Heartfelt: main"></span></td>
+</tr>
+</tbody>
+</table>
+</div>
+                  <div class="matrix-foot"><button type="button" id="matrixToggle" class="btn" aria-expanded="false"><span class="when-collapsed"><span data-lang="en">Show all 29 (+15)</span><span data-lang="pt">Mostrar todas 29 (+15)</span></span><span class="when-expanded"><span data-lang="en">Show main only</span><span data-lang="pt">Mostrar só principais</span></span></button></div>
+                </div>
+                <p class="note mono">
+                  <span data-lang="en">Columns are jobs in order, not years. Dot size shows how central each technology was in that job.</span>
+                  <span data-lang="pt">As colunas são empregos por ordem, não anos. O tamanho do ponto mostra o peso de cada tecnologia nesse emprego.</span>
+                </p>
+              </div>
+            </section>
+
+            <section id="experience" class="ln">
+              <span class="n" aria-hidden="true">31</span>
+              <div>
+                <h2><span data-lang="en">Experience</span><span data-lang="pt">Experiência</span></h2>
+                <div class="jobs-list">
+<article class="job">
+<div class="job-head"><h3>Software Developer · Heartfelt Technologies Ltd</h3><span class="meta mono"><span data-lang="en">Sep 2026 — now · Remote</span><span data-lang="pt">Set 2026 — atual · Remoto</span></span></div>
+<ul><li><span data-lang="en">Development of clinical trial management software, centred on the electronic Case Report Form (eCRF) platform.</span><span data-lang="pt">Desenvolvimento de software de gestão de ensaios clínicos, centrado na plataforma de eCRF (Case Report Form eletrónico).</span></li><li><span data-lang="en">Building system integrations and in‑house tools.</span><span data-lang="pt">Desenvolvimento de integrações entre sistemas e de ferramentas internas.</span></li></ul>
+<p class="stack mono">TypeScript · Next.js · React · AWS · PostgreSQL · Git · MySQL · JavaScript · Tailwind CSS · SolidJS · Drizzle · REST · GitHub Actions · Go · Angular · Node.js · Ionic · Cordova / Capacitor</p>
+</article>
+<article class="job">
+<div class="job-head"><h3>Software Developer · Cambridge Digital Health</h3><span class="meta mono"><span data-lang="en">Jan 2020 — Aug 2026 · Remote</span><span data-lang="pt">Jan 2020 — Ago 2026 · Remoto</span></span></div>
+<ul><li><span data-lang="en">Full‑stack development of web and mobile (hybrid) apps for the healthcare sector.</span><span data-lang="pt">Desenvolvimento full‑stack de aplicações web e mobile (híbridas) para o setor da saúde.</span></li><li><span data-lang="en">Involved in multiple stages of the development cycle, with emphasis on implementation.</span><span data-lang="pt">Envolvido em múltiplas fases do ciclo de desenvolvimento, com ênfase na implementação.</span></li></ul>
+<p class="stack mono">Angular · TypeScript · PostgreSQL · Git · FatFractal · Ionic · Cordova / Capacitor · Node.js · Express · SCSS · Next.js · React · Tailwind CSS · Drizzle · MySQL · JavaScript · GitHub Actions · Go · SolidJS · REST · AWS</p>
+</article>
+<article class="job">
+<div class="job-head"><h3>Information Systems Consultant · ITSCredit</h3><span class="meta mono"><span data-lang="en">Jun 2018 — Dec 2019 · Porto</span><span data-lang="pt">Jun 2018 — Dez 2019 · Porto</span></span></div>
+<ul><li><span data-lang="en">Full‑stack development for credit &amp; banking processes.</span><span data-lang="pt">Desenvolvimento full‑stack em processos de crédito e banca.</span></li><li><span data-lang="en">Small team lead; international delivery.</span><span data-lang="pt">Liderança de pequena equipa; entrega internacional.</span></li></ul>
+<p class="stack mono">C# · ASP.NET MVC · SQL Server · TypeScript · TFS · Entity Framework · REST · IIS · Angular · JavaScript · CSS / SCSS · jQuery</p>
+</article>
+<article class="job">
+<div class="job-head"><h3>Information Systems Consultant · ITSector</h3><span class="meta mono"><span data-lang="en">May 2016 — Jun 2018 · Porto</span><span data-lang="pt">Mai 2016 — Jun 2018 · Porto</span></span></div>
+<ul><li><span data-lang="en">Banking solutions development, focused on credit processes and credit recovery.</span><span data-lang="pt">Desenvolvimento de soluções para banca, com foco em processos de crédito e recuperação de crédito.</span></li><li><span data-lang="en">System integrations, database work and deployment.</span><span data-lang="pt">Integrações entre sistemas, bases de dados e deployment.</span></li></ul>
+<p class="stack mono">C# · ASP.NET (Web Forms, MVC) · SQL Server · IIS · TFS · CSS / SCSS · Entity Framework · REST · TypeScript · JavaScript · jQuery</p>
+</article>
+<article class="job">
+<div class="job-head"><h3>Web Developer · PcPlus</h3><span class="meta mono"><span data-lang="en">May 2015 — Mar 2016 · Porto</span><span data-lang="pt">Mai 2015 — Mar 2016 · Porto</span></span></div>
+<ul><li><span data-lang="en">Front‑end &amp; back‑end of a billing system.</span><span data-lang="pt">Front‑end e back‑end de sistema de faturação.</span></li></ul>
+<p class="stack mono">ASP.NET MVC · C# · SQL Server · CSS · JavaScript · jQuery · Entity Framework · Bootstrap · IIS</p>
+</article>
+                </div>
+              </div>
+            </section>
+
+            <section id="skills" class="ln">
+              <span class="n" aria-hidden="true">52</span>
+              <div>
+                <h2><span data-lang="en">Skills</span><span data-lang="pt">Competências</span></h2>
+                <div class="chips mono"><span class="chip">PostgreSQL</span><span class="chip">TypeScript</span><span class="chip">Next.js</span></div>
+                <p class="skills-list mono">React · Go · AWS · Angular · Node.js · C# / .NET · SQL Server · MySQL · Drizzle · Tailwind CSS · HTML/CSS · JavaScript · REST APIs · Git/GitHub · Ionic · SolidJS</p>
+                <p class="plain">
+                  <span data-lang="en"><strong>Languages:</strong> Portuguese, English</span>
+                  <span data-lang="pt"><strong>Idiomas:</strong> Português, Inglês</span>
+                </p>
+              </div>
+            </section>
+
+            <section id="education" class="ln">
+              <span class="n" aria-hidden="true">58</span>
+              <div>
+                <h2><span data-lang="en">Education</span><span data-lang="pt">Formação</span></h2>
+                <div class="job-head">
+                  <h3><span data-lang="en">MSc in Informatics Engineering</span><span data-lang="pt">Mestrado em Engenharia Informática</span></h3>
+                  <span class="meta mono">2007 — 2014</span>
+                </div>
+                <div class="plain"><span data-lang="en">University of Coimbra, Portugal</span><span data-lang="pt">Universidade de Coimbra, Portugal</span></div>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+
+      <div class="statusbar mono">
+        <span class="branch">● main</span>
+        <span>Porto, Portugal</span>
+        <span><span data-lang="en">Remote</span><span data-lang="pt">Remoto</span></span>
+        <button type="button" id="themeToggle" class="btn push">
+          <span class="when-dark">☾ <span data-lang="en">dark</span><span data-lang="pt">escuro</span></span>
+          <span class="when-light">☀ <span data-lang="en">light</span><span data-lang="pt">claro</span></span>
+        </button>
+        <a class="btn" href="./leandro_barroso_cv.pdf" download>↓ PDF</a>
+      </div>
+    </div>
+
+    <p class="site-foot mono">
+      <span data-lang="en">Built by Leandro Barroso with HTML, CSS and vanilla JS. Source on <a href="https://github.com/lafbarroso/cv" target="_blank" rel="noopener noreferrer">GitHub</a>.</span>
+      <span data-lang="pt">Construído por Leandro Barroso com HTML, CSS e vanilla JS. Código no <a href="https://github.com/lafbarroso/cv" target="_blank" rel="noopener noreferrer">GitHub</a>.</span>
+    </p>
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        function setLang(lang) {
+          root.lang = lang;
+          localStorage.setItem("lang", lang);
+          document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+            b.setAttribute("aria-pressed", String(b.dataset.setLang === lang));
+          });
+        }
+        document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+          b.addEventListener("click", function () { setLang(b.dataset.setLang); });
+        });
+        setLang(root.lang === "pt" ? "pt" : "en");
+
+        var themeBtn = document.getElementById("themeToggle");
+        function syncTheme() {
+          var t = root.dataset.theme;
+          themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
+        }
+        themeBtn.addEventListener("click", function () {
+          root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+          localStorage.setItem("theme", root.dataset.theme);
+          syncTheme();
+        });
+        syncTheme();
+
+        var stack = document.getElementById("stack");
+        var toggle = document.getElementById("matrixToggle");
+        toggle.addEventListener("click", function () {
+          var open = stack.classList.toggle("show-all");
+          toggle.setAttribute("aria-expanded", String(open));
+        });
+      })();
+    </script>
   </body>
 </html>
